@@ -5,8 +5,8 @@ mode: agent
 
 # Phase 1: Planning & Requirements Analysis
 
-> **Bước 1-2:** Dùng agent **🔎 BA** (Business Analyst) → Phân tích yêu cầu, tạo PRD, User Stories
-> **Bước 3-4:** Dùng agent **📋 PM** (Project Manager) → Sprint Planning, Risk Assessment
+> **Bước 1-2:** Dùng agent **BA** (Business Analyst) → Phân tích yêu cầu, tạo PRD, User Stories
+> **Bước 3-4:** Dùng agent **PM** (Project Manager) → Sprint Planning, Risk Assessment
 
 ---
 

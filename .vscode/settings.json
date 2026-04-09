@@ -1,0 +1,35 @@
+{
+  "github.copilot.chat.codeGeneration.instructions": [
+    {
+      "text": "CRITICAL: Always read .agents/context/ACTIVE_CONTEXT.md at the start of every session. Update this file after each completed step with what was done, current step, and next steps."
+    },
+    {
+      "file": ".agents/context/ACTIVE_CONTEXT.md"
+    },
+    {
+      "file": ".github/copilot-instructions.md"
+    }
+  ],
+  "github.copilot.chat.testGeneration.instructions": [
+    {
+      "text": "Read .agents/context/ACTIVE_CONTEXT.md to understand which module and feature you are testing. Follow the project's test patterns for that module."
+    }
+  ],
+  "github.copilot.chat.reviewSelection.instructions": [
+    {
+      "text": "Before reviewing code, read .agents/context/ACTIVE_CONTEXT.md to understand the current task and what changes are expected. Flag any inconsistencies with the planned changes."
+    }
+  ],
+  "github.copilot.chat.commitMessageGeneration.instructions": [
+    {
+      "text": "Format: type(scope): description. Types: feat, fix, docs, refactor, test, chore. Read ACTIVE_CONTEXT.md to understand the scope of current changes."
+    }
+  ],
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true
+  },
+  "github.copilot.enable": {
+    "*": true
+  },
+  "github.copilot.editor.enableAutoCompletions": true
+}
