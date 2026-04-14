@@ -76,10 +76,10 @@ Trong Explorer bên trái phải thấy 3 folder:
 - `🎨 Frontend (React)`
 - `🤖 ML Service (Python)`
 
-**Cách tạo workspace**
+**Cách tạo workspace và import mẫu này vào dự án**
 ex: 
-+)b1: Copy agents + prompts vào FE và ML
-+)b2: Tạo file datn.code-workspace trong folder gốc
++)b1: Copy agents + prompts vào FE và ML <br>
++)b2: Tạo file datn.code-workspace trong folder gốc <br>
 +)b3: Mở file datn.code-workspace
 
 ### Bước 1.3 — Reload nếu agents chưa hiện

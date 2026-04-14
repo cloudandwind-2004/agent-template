@@ -1,7 +1,13 @@
 {
   "github.copilot.chat.codeGeneration.instructions": [
     {
-      "text": "CRITICAL: Always read .agents/context/ACTIVE_CONTEXT.md at the start of every session. Update this file after each completed step with what was done, current step, and next steps."
+      "text": "CRITICAL: You MUST follow this exact order: (1) Read .agents/context/PROJECT_OVERVIEW.md to understand the project. (2) Read .agents/context/WORK_HISTORY.md to understand what has been done before — avoid duplicating work. (3) Read .agents/context/ACTIVE_CONTEXT.md to understand the current task. (4) Follow the Development Pipeline: PM → BA → Tech Lead → Dev → Tester. NEVER skip phases. NEVER jump straight to coding. (5) When a task is DONE, summarize it into WORK_HISTORY.md before archiving."
+    },
+    {
+      "file": ".agents/context/PROJECT_OVERVIEW.md"
+    },
+    {
+      "file": ".agents/context/WORK_HISTORY.md"
     },
     {
       "file": ".agents/context/ACTIVE_CONTEXT.md"
